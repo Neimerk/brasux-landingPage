@@ -33,7 +33,7 @@ export default function RootLayout({
         <Navbar />
         
         {/* O padding-top (pt-16) compensa a altura da Navbar fixa */}
-        <div className="flex-1 pt-16">
+        <div className="flex-1">
           {children}
         </div>
       </body>

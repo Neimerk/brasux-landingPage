@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { produtos } from '@/data/produtos';
 
 export default function Navbar() {
@@ -20,8 +21,15 @@ export default function Navbar() {
     <>
       {/* BARRA SUPERIOR - Z-index alto para ficar sobre tudo */}
       <nav className="fixed top-0 left-0 w-full z-100 bg-slate-950 border-b border-white/10 h-16 flex items-center justify-between px-6">
-        <Link href="/" className="text-white font-black text-xl tracking-tighter group">
-          Bras<span className="text-indigo-500 group-hover:text-indigo-400 transition-colors">UX</span>
+        {/* LOGO BRASUX COM IMAGEM */}
+        <Link href="/" className="flex items-center gap-3 group">
+          <Image 
+            src="/logo-brasux.png" // Caminho relativo à pasta public
+            alt="Logo BrasUX"
+            width={158} // Ajuste o tamanho conforme necessário (ex: 48px de largura)
+            height={158} // Manter a proporção 1:1
+            className="group-hover:rotate-360 transition-transform duration-1500" // Efeito opcional de rotação
+          />
         </Link>
 
         <button 

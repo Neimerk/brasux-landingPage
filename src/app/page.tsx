@@ -17,12 +17,25 @@ export default function Home() {
             Bras<span className="text-indigo-500">UX</span>: Estética <br/> que gera resultado.
           </h1>
           <p className="text-lg md:text-2xl text-slate-400 max-w-3xl mx-auto mb-12 font-light leading-relaxed">
-            Desenvolvemos landing pages de alta performance com foco em <span className="text-white font-medium italic">Brasilidade</span> e conversão para os 12 principais nichos do mercado.
+            Desenvolvemos <strong className='text-2xl text-amber-50 font-black'>landing pages</strong> de alta performance com foco em <span className="text-white font-medium italic">Brasilidade</span> e 
+            conversão para qualquer nicho do mercado.
           </p>
-          <div className="flex flex-wrap justify-center gap-6">
-            <button className="bg-white text-slate-950 px-10 py-4 rounded-full font-bold hover:bg-indigo-500 hover:text-white transition-all transform hover:scale-105 shadow-xl shadow-indigo-500/10">
+          <div>
+            <p className="text-indigo-100 font-bold text-xl">
+              Estamos em promoção de lançamento da BrasUX -
+            </p>
+            <p className='text-indigo-300 font-bold text-2xl'>
+              Landing Pages até pela metade do preço de mercado!
+            </p>
+          </div>
+          <div className="flex flex-wrap justify-center gap-6 mt-7">
+            <Link 
+              href="https://wa.me/5548984470474?text=Olá! Gostaria de solicitar um orçamento para uma Landing Page da BrasUX."
+              target="_blank"
+              className="px-8 py-4 bg-white text-black font-bold rounded-full hover:bg-amber-500 transition-all duration-300 shadow-[0_0_20px_rgba(255,255,255,0.3)] hover:shadow-amber-500/50"
+            >
               Solicitar Orçamento
-            </button>
+            </Link>
             <a href="#nichos" className="px-10 py-4 border border-white/20 text-white rounded-full font-bold hover:bg-white/5 transition-all">
               Explorar Ecossistema
             </a>
@@ -38,11 +51,11 @@ export default function Home() {
               Nosso Ecossistema
             </h2>
             <p className="text-slate-500 text-lg">
-              Soluções sob medida para 12 segmentos. Escolha o seu nicho e veja a mágica acontecer.
+              Soluções sob medida para alguns segmentos. Escolha o seu nicho e veja a mágica acontecer.
             </p>
           </div>
           <div className="text-slate-300 font-mono text-sm uppercase hidden md:block">
-            Foundations / 2026 / SC
+            Foundations / 2025 / SC
           </div>
         </div>
         
@@ -83,7 +96,7 @@ export default function Home() {
       {/* FOOTER MÍNIMO */}
       <footer className="bg-white border-t border-slate-100 py-12 px-6">
         <div className="container mx-auto flex flex-col md:flex-row justify-between items-center text-[10px] text-slate-400 uppercase tracking-[0.5em]">
-          <span>BrasUX © 2026 - Florianópolis</span>
+          <span>BrasUX © 2025 - Florianópolis</span>
           <div className="flex gap-8 mt-6 md:mt-0">
             <span>Next.js 15</span>
             <span>Tailwind CSS</span>
