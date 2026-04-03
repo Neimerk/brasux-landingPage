@@ -1,28 +1,29 @@
 import type { Config } from "tailwindcss";
 
 const config: Config = {
-  // Define onde o Tailwind deve procurar por classes
+  // Atualizei o content para incluir a pasta /templates que vi no seu VS Code
   content: [
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/templates/**/*.{js,ts,jsx,tsx,mdx}", // Adicionado para garantir o MedicinaTemplate
   ],
   theme: {
     extend: {
-      // Extensão da paleta de cores para os nichos da BrasUX
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
       },
-      // Configuração das animações personalizadas para as Landing Pages
       animation: {
+        // 30s para um movimento elegante e calmo
         'marquee': 'marquee 30s linear infinite',
-        'marquee-fast': 'marquee 12s linear infinite',
+        'marquee-fast': 'marquee 15s linear infinite',
       },
-      // Keyframes para o efeito de deslize infinito
       keyframes: {
         marquee: {
-          '0%': { transform: 'translateX(0%)' },
+          // O segredo do loop infinito: movemos até -50% 
+          // assumindo que os itens foram duplicados no componente
+          '0%': { transform: 'translateX(0)' },
           '100%': { transform: 'translateX(-50%)' },
         },
       },

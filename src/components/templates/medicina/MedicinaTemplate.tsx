@@ -40,11 +40,14 @@ export default function MedicinaTemplate({ data }: { data: Produto }) {
         </div>
       </header>
 
-      <Marquee 
-        items={safety} 
-        speed="slow" 
-        className="bg-slate-900 text-blue-400 py-4 font-sans font-bold uppercase text-[9px] tracking-[0.4em]" 
-      />
+      {/* SEÇÃO MARQUEE / SAFETY */}
+      <div className="bg-slate-900 border-y border-slate-800">
+        <Marquee 
+          items={safety} 
+          speed="slow" 
+          className="text-blue-300 py-3 md:py-5" 
+        />
+      </div>
 
       {/* COMPONENTE DE SERVIÇOS (Aproveitando sua estrutura) */}
       <MedicalServices />
