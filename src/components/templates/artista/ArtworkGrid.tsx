@@ -2,9 +2,9 @@
 
 export default function ArtworkGrid() {
   const artworks = [
-    { title: "Fractal Urbano", type: "Digital", img: "https://images.unsplash.com/photo-1541701494587-cb58502866ab" },
-    { title: "Sombras da Ilha", type: "Oil on Canvas", img: "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5" },
-    { title: "Jeca Moderno", type: "Mixed Media", img: "https://images.unsplash.com/photo-1515405848045-2d83a7a7283c" }
+    { title: "Fractal Urbano", type: "Digital", img: "/assets/artista/pintura1.jpeg" },
+    { title: "Sombras da Ilha", type: "Oil on Canvas", img: "/assets/artista/pintura2.jpeg" },
+    { title: "Jeca Moderno", type: "Mixed Media", img: "/assets/artista/pintura3.jpeg" }
   ];
 
   return (

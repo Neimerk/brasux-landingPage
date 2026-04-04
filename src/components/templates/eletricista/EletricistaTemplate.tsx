@@ -1,3 +1,4 @@
+/* eslint-disable react/jsx-no-comment-textnodes */
 /* eslint-disable @next/next/no-img-element */
 import { Produto } from "@/data/produtos";
 import Marquee from "../Marquee";
@@ -35,9 +36,18 @@ export default function EletricistaTemplate({ data }: { data: Produto }) {
             className="bg-amber-500 text-black hover:bg-amber-400 px-12 py-6 rounded-none font-black uppercase text-xs tracking-widest"
           />
         </div>
+
+        {/* Background Image Abstract */}
+        <div className="absolute right-0 top-0 w-full lg:w-1/2 h-full z-0 opacity-20 lg:opacity-100">
+           <img 
+             src="/assets/eletricista/caixa-de-luz.png" 
+             alt="Caixa de Luz Residencial" 
+             className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000"
+           />
+        </div>
       </header>
 
-      <Marquee items={tags} speed="normal" className="bg-zinc-900 text-amber-500 py-5 font-bold uppercase text-[10px] tracking-[0.4em] border-b border-zinc-800" />
+      <Marquee items={tags} speed="normal" className="bg-zinc-900 text-amber-500 py-5 font-bold uppercase text-[17px] tracking-[0.4em] border-b border-zinc-800" />
 
       {/* 2. GALERIA DE PROJETOS - INTEGRADA */}
       <ProjectGallery />
@@ -94,6 +104,12 @@ export default function EletricistaTemplate({ data }: { data: Produto }) {
         </div>
       </section>
 
+      <img 
+        src="/assets/eletricista/eletrica.jpg"
+        alt="Eletricista em Ação"
+        className="w-full h-full object-cover"
+      />
+
       {/* 5. FAQ */}
       <section className="py-32 bg-zinc-950 border-t border-zinc-900">
         <div className="container mx-auto px-6 max-w-4xl">
@@ -121,7 +137,7 @@ export default function EletricistaTemplate({ data }: { data: Produto }) {
       {/* FOOTER */}
       <footer className="py-24 border-t border-zinc-900 bg-black">
         <div className="container mx-auto px-6 flex flex-col items-center gap-6">
-           <div className="h-[1px] w-24 bg-amber-500 animate-pulse"></div>
+           <div className="h-px w-24 bg-amber-500 animate-pulse"></div>
            <p className="font-mono text-[9px] uppercase tracking-[0.5em] text-zinc-700">
              power.grid@brasux:~/electric# current --stable
            </p>

@@ -1,9 +1,9 @@
 /* eslint-disable @next/next/no-img-element */
 export default function SmileGallery() {
   const images = [
-    "https://images.unsplash.com/photo-1597764690523-15bea4c581c9",
-    "https://images.unsplash.com/photo-1516203173041-99713cc55ca9",
-    "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e"
+    "/assets/odontologia/raio-x.jpeg",
+    "/assets/odontologia/clinica-odontologica.jpeg",
+    "/assets/odontologia/sorriso-bonito.png"
   ];
 
   return (

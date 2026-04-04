@@ -11,27 +11,34 @@ export default function MedicinaTemplate({ data }: { data: Produto }) {
   return (
     <main className="min-h-screen bg-white text-slate-900 font-serif selection:bg-blue-50">
       
-      {/* HERO MEDICINA - Foco em Confiança e Acolhimento */}
-      <header className="relative py-24 md:py-40 overflow-hidden bg-slate-50/50">
-        <div className="absolute top-0 right-0 w-1/2 h-full bg-blue-100/20 -skew-x-12 translate-x-1/4 pointer-events-none"></div>
+      {/* HERO MEDICINA - Foco em Confiança e Acolhimento com Fundo Clean */}
+      <header className="relative py-24 md:py-40 overflow-hidden bg-white">
         
+        {/* A Imagem de Background - Balcão Moderno */}
+        <img 
+          src="/assets/medicina/clinica-medica.jpg" 
+          alt="Fundo de Clínica Médica BrasUX" 
+          className="absolute inset-0 w-full h-full object-cover object-center grayscale-30 opacity-[0.3] transition-all duration-1000 group-hover:grayscale-0 group-hover:opacity-40"
+        />
+
+        {/* CONTEÚDO PRINCIPAL (z-10 para ficar sobre o background) */}
         <div className="container mx-auto px-6 relative z-10">
-          <div className="inline-flex items-center gap-3 mb-8 px-5 py-2 rounded-full border border-blue-200 bg-white text-blue-700 text-[10px] uppercase font-black tracking-[0.2em] shadow-sm">
+          <div className="inline-flex items-center gap-3 mb-8 px-5 py-2 rounded-full border border-blue-200 bg-white/90 text-blue-700 text-[10px] uppercase font-black tracking-[0.2em] shadow-sm backdrop-blur-sm">
             <span className="w-2 h-2 rounded-full bg-blue-600 animate-pulse"></span>
             Unidade Florianópolis: Disponível
           </div>
           
-          <h1 className="text-6xl md:text-9xl font-black text-slate-900 mb-8 leading-[0.85] tracking-tighter italic uppercase">
+          <h1 className="text-6xl md:text-9xl font-black text-slate-900 mb-8 leading-[0.85] tracking-tighter italic uppercase text-shadow-sm shadow-white/80">
             {data.titulo}
           </h1>
           
-          <p className="text-xl md:text-3xl text-slate-500 max-w-3xl mb-12 font-light leading-tight">
+          <p className="text-xl md:text-3xl text-slate-500 max-w-3xl mb-12 font-light leading-tight text-shadow-sm shadow-white/80">
             {data.subtitulo} <span className="text-blue-600/80 font-medium italic">Saúde de alta performance</span> com foco no paciente.
           </p>
 
           <div className="flex flex-wrap gap-6">
-             <ButtonWpp 
-              phone="5548999999999" 
+            <ButtonWpp 
+              phone="5548984470474" 
               message="Olá! Gostaria de agendar uma consulta." 
               label="Agendar via WhatsApp"
               className="bg-blue-600 text-white hover:bg-blue-700 px-10 py-5 rounded-full text-xs font-bold tracking-widest uppercase transition-all shadow-lg hover:shadow-blue-200"
@@ -40,12 +47,14 @@ export default function MedicinaTemplate({ data }: { data: Produto }) {
         </div>
       </header>
 
-      {/* SEÇÃO MARQUEE / SAFETY */}
+      {/* SEÇÃO MARQUEE / SAFETY - DOBRADO E IMPACTANTE */}
       <div className="bg-slate-900 border-y border-slate-800">
         <Marquee 
           items={safety} 
           speed="slow" 
-          className="text-blue-300 py-3 md:py-5" 
+          // text-[22px] no mobile e [28px] no desktop
+          // py-6 ou py-8 para dar altura à faixa e acomodar o texto grande
+          className="text-blue-300 py-6 md:py-8 font-sans font-bold uppercase text-[22px] md:text-[28px] tracking-widest" 
         />
       </div>
 
@@ -62,7 +71,7 @@ export default function MedicinaTemplate({ data }: { data: Produto }) {
             <div className="absolute -inset-4 bg-blue-600/5 rounded-3xl blur-2xl group-hover:bg-blue-600/10 transition-all duration-700"></div>
             <div className="relative aspect-4/5 bg-white rounded-2xl overflow-hidden shadow-2xl border border-white">
                <img 
-                src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d" 
+                src="/assets/medicina/medico.jpeg"
                 alt="Corpo Clínico" 
                 className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000 scale-105 group-hover:scale-100"
                />
@@ -79,7 +88,7 @@ export default function MedicinaTemplate({ data }: { data: Produto }) {
                <span className="text-blue-600">Atendimento Humanizado</span>
              </h3>
              <p className="text-slate-600 text-xl leading-relaxed mb-12 font-light italic">
-               Unimos a precisão do diagnóstico avançado com o acolhimento necessário para um tratamento eficaz. Localizados estrategicamente em Florianópolis, oferecemos uma estrutura completa para o seu bem-estar.
+               Sua saúde merece a precisão de instrumentos avançados e o conforto de um atendimento especializado. Criamos um ambiente seguro e moderno para que cada diagnóstico seja o primeiro passo para o seu bem-estar.
              </p>
              <div className="grid grid-cols-1 sm:grid-cols-2 gap-12">
                 <div className="border-l-2 border-blue-600 pl-6 py-2">
@@ -92,6 +101,54 @@ export default function MedicinaTemplate({ data }: { data: Produto }) {
                 </div>
              </div>
           </div>
+        </div>
+      </section>
+
+      {/* SEÇÃO: TECNOLOGIA DE PONTA E ATENDIMENTO HUMANIZADO */}
+      <section className="py-24 container mx-auto px-6 overflow-hidden">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          
+          {/* CONTEÚDO TEXTUAL DE IMPACTO (Lado Esquerdo) */}
+          <div className="flex flex-col order-2 lg:order-1">
+            <div className="w-16 h-1 bg-blue-600 mb-8"></div>
+            
+            <h2 className="text-4xl md:text-6xl font-black mb-8 italic uppercase tracking-tighter leading-none text-slate-900">
+              Tecnologia de Ponta e <br />
+              <span className="text-blue-600">Eficiência Profissional</span>
+            </h2>
+            
+            <p className="text-slate-600 text-xl leading-relaxed mb-12 font-light border-l-4 border-blue-600 pl-6 italic">
+              &quot;Unimos a precisão do diagnóstico avançado — de análises laboratoriais a ressonâncias magnéticas de alta 
+              definição — ao acolhimento necessário para um tratamento eficaz em Florianópolis.&quot;
+            </p>
+
+            {/* DIFERENCIAIS TÉCNICOS */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 border-t border-slate-100 pt-12">
+              <div className="border-l border-slate-200 pl-6">
+                <span className="block text-2xl font-black uppercase italic text-slate-900">Segurança</span>
+                <span className="text-[10px] text-slate-400 uppercase tracking-widest">Protocolos Rigorosos</span>
+              </div>
+              <div className="border-l border-slate-200 pl-6">
+                <span className="block text-2xl font-black uppercase italic text-slate-900">Agilidade</span>
+                <span className="text-[10px] text-slate-400 uppercase tracking-widest">Exames sem Espera</span>
+              </div>
+            </div>
+          </div>
+
+          {/* IMAGEM DO EXAME/RESSONÂNCIA (Lado Direito) */}
+          <div className="relative aspect-square overflow-hidden group shadow-2xl rounded-2xl order-1 lg:order-2">
+            <img 
+              src="/assets/medicina/ressonancia-magnetica.jpg" 
+              alt="Tecnologia em Diagnóstico - BrasUX Medicina" 
+              className="w-full h-full object-cover grayscale transition-all duration-1000 group-hover:grayscale-0 group-hover:scale-105"
+            />
+            {/* Overlay gradiente para legibilidade do texto interno se houver */}
+            <div className="absolute inset-0 bg-linear-to-t from-slate-900/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 flex flex-col justify-end p-8">
+              <span className="text-white text-xs font-bold uppercase tracking-[0.3em]">Corpo Clínico Especializado</span>
+              <span className="text-white/70 text-[10px] uppercase">Excelência em Diagnóstico</span>
+            </div>
+          </div>
+
         </div>
       </section>
 

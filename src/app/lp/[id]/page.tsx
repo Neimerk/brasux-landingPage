@@ -1,10 +1,8 @@
 import { produtos } from '@/data/produtos';
 import { notFound } from 'next/navigation';
 
-// IMPORTAÇÕES USANDO NAMED EXPORTS (Evita erro de 'object' no render)
+// IMPORTAÇÕES USANDO NAMED EXPORTS
 import AdvocaciaTemplate from '@/components/templates/advocacia/AdvocaciaTemplate';
-
-// Por enquanto, mantenha os outros como estão, ou aplique a mesma lógica de pasta se já os criou:
 import SoftwareTemplate from '@/components/templates/software/SoftwareTemplate';
 import ArquiteturaTemplate from '@/components/templates/arquitetura/ArquiteturaTemplate';
 import EngenhariaTemplate from '@/components/templates/engenharia/EngenhariaTemplate';
@@ -16,6 +14,13 @@ import OdontologiaTemplate from '@/components/templates/odontologia/OdontologiaT
 import InstitutoSocialTemplate from '@/components/templates/instituto/InstitutoSocialTemplate';
 import MusicoTemplate from '@/components/templates/musico/MusicoTemplate';
 import ArtistaVisualTemplate from '@/components/templates/artista/ArtistaVisualTemplate';
+
+// SOLUÇÃO PARA O ERRO DE BUILD: Gera as rotas estáticas antecipadamente
+export async function generateStaticParams() {
+  return produtos.map((produto) => ({
+    id: produto.id,
+  }));
+}
 
 export default async function LandingPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
@@ -39,6 +44,7 @@ export default async function LandingPage({ params }: { params: Promise<{ id: st
     artista: <ArtistaVisualTemplate data={data} />,
   };
 
+  // Mantém a lógica de retorno do template ou o fallback em produção
   if (templates[id]) return templates[id];
 
   return (

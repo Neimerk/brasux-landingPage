@@ -23,9 +23,9 @@ export default function MusicoTemplate({ data }: { data: Produto }) {
 
         <div className="z-20 container mx-auto">
           <div className="flex justify-center items-center gap-4 mb-8">
-            <div className="w-12 h-[1px] bg-purple-500 opacity-50"></div>
+            <div className="w-12 h-px bg-purple-500 opacity-50"></div>
             <span className="text-[10px] md:text-xs font-black uppercase tracking-[0.6em] text-purple-400">Professional Audio Engine</span>
-            <div className="w-12 h-[1px] bg-purple-500 opacity-50"></div>
+            <div className="w-12 h-px bg-purple-500 opacity-50"></div>
           </div>
 
           <h2 className="text-6xl md:text-[9rem] font-black z-20 tracking-tighter mb-8 uppercase leading-[0.85] italic drop-shadow-2xl">
@@ -51,12 +51,21 @@ export default function MusicoTemplate({ data }: { data: Produto }) {
            <div className="w-2 h-2 rounded-full bg-red-600 animate-pulse"></div>
            <span className="text-[10px] font-mono uppercase tracking-widest">Mastering_Active</span>
         </div>
+
+        {/* Background Image Abstract */}
+        <div className="absolute right-0 top-0 w-full lg:w-1/2 h-full z-0 opacity-20 lg:opacity-100">
+           <img 
+             src="/assets/musico/cantor.png" 
+             alt="Caixa de Luz Residencial" 
+             className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000"
+           />
+        </div>
       </header>
 
       <Marquee items={tourKeywords} speed="fast" className="bg-purple-600 text-black py-5 font-black uppercase italic border-y border-purple-400" />
 
       {/* MEDIA CENTER - O Som da BrasUX */}
-      <section id="media" className="bg-gradient-to-b from-[#050505] to-zinc-950">
+      <section id="media" className="bg-linear-to-b from-[#050505] to-zinc-950">
         <MediaCenter />
       </section>
 
@@ -68,7 +77,7 @@ export default function MusicoTemplate({ data }: { data: Produto }) {
       {/* BOOKING / ATENDIMENTO */}
       <section className="container mx-auto px-6 py-32 text-center">
         <div className="max-w-4xl mx-auto border border-white/5 bg-zinc-900/30 p-12 md:p-20 rounded-2xl backdrop-blur-sm relative overflow-hidden">
-          <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-purple-500 to-transparent"></div>
+          <div className="absolute top-0 left-0 w-full h-1 bg-linear-to-r from-transparent via-purple-500 to-transparent"></div>
           
           <h3 className="text-4xl md:text-6xl font-black uppercase italic mb-8 tracking-tighter">
             Booking & <span className="text-purple-500">Imprensa</span>

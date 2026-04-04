@@ -1,4 +1,4 @@
-'use client' // Define como Client Component para permitir animações e estilos dinâmicos
+'use client' 
 
 interface MarqueeProps {
   items: string[];
@@ -7,10 +7,7 @@ interface MarqueeProps {
 }
 
 export default function Marquee({ items, speed = 'normal', className = "" }: MarqueeProps) {
-  // Calculamos a duração baseada na prop speed
   const duration = speed === 'fast' ? '15s' : speed === 'slow' ? '50s' : '30s';
-
-  // Duplicamos os itens para criar o efeito de loop infinito sem saltos
   const displayItems = [...items, ...items];
 
   return (
@@ -18,7 +15,6 @@ export default function Marquee({ items, speed = 'normal', className = "" }: Mar
       <div 
         className="flex shrink-0 items-center whitespace-nowrap min-w-full"
         style={{
-          // Injetamos a animação via CSS inline para garantir que funcione
           animation: `marquee-animation ${duration} linear infinite`,
           display: 'flex',
           width: 'max-content'
@@ -27,14 +23,17 @@ export default function Marquee({ items, speed = 'normal', className = "" }: Mar
         {displayItems.map((item, index) => (
           <span 
             key={index} 
-            className="mx-4 md:mx-10 text-[10px] md:text-[11px] font-bold uppercase tracking-[0.3em] text-blue-400"
+            // REMOVEMOS: text-[10px], md:text-[11px] e tracking-[0.3em] daqui
+            // MANTEMOS: Apenas margens e o que é estrutural do item
+            className="mx-6 md:mx-12 flex items-center"
           >
             {item}
+            {/* Adicionei um separador sutil para organizar melhor visualmente */}
+            <span className="ml-12 md:ml-24 opacity-20 text-blue-300">•</span>
           </span>
         ))}
       </div>
 
-      {/* Injeção global dos keyframes compatível com Client Components */}
       <style>{`
         @keyframes marquee-animation {
           from { transform: translateX(0); }

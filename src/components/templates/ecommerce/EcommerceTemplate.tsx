@@ -44,7 +44,7 @@ export default function EcommerceTemplate({ data }: { data: Produto }) {
       <Marquee 
         items={promo} 
         speed="normal" 
-        className="bg-gray-950 text-white py-5 font-bold uppercase text-[10px] tracking-[0.2em] border-y border-white/10" 
+        className="bg-gray-950 text-white py-5 font-bold uppercase text-[13px] tracking-[0.2em] border-y border-white/10" 
       />
 
       {/* SEÇÃO 01: CATEGORIAS EM DESTAQUE */}

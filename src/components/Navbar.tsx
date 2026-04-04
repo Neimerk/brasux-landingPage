@@ -24,7 +24,7 @@ export default function Navbar() {
         {/* LOGO BRASUX COM IMAGEM */}
         <Link href="/" className="flex items-center gap-3 group">
           <Image 
-            src="/logo-brasux.png" // Caminho relativo à pasta public
+            src="/assets/shared/logo-brasux.png" // Caminho relativo à pasta public
             alt="Logo BrasUX"
             width={158} // Ajuste o tamanho conforme necessário (ex: 48px de largura)
             height={158} // Manter a proporção 1:1
@@ -85,7 +85,7 @@ export default function Navbar() {
 
             <div className="mt-16 pt-8 border-t border-white/5 w-full text-center">
               <p className="text-slate-600 text-[9px] uppercase tracking-[0.4em]">
-                BrasUX © 2026 — Florianópolis, SC
+                BrasUX © 2025 — Rio de Janeiro, Brasil
               </p>
             </div>
           </div>

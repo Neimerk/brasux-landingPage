@@ -36,14 +36,14 @@ export default function ArquiteturaTemplate({ data }: { data: Produto }) {
         {/* Background Image Abstract */}
         <div className="absolute right-0 top-0 w-full lg:w-1/2 h-full z-0 opacity-20 lg:opacity-100">
            <img 
-             src="https://images.unsplash.com/photo-1487958449943-2429e8be8625" 
+             src="/assets/arquitetura/fachada-arquitetura.jpeg" 
              alt="Arquitetura Minimalista" 
              className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000"
            />
         </div>
       </header>
 
-      <Marquee items={categories} speed="slow" className="bg-white border-y border-neutral-200 py-6 font-sans text-[10px] uppercase tracking-[0.5em] text-neutral-400" />
+      <Marquee items={categories} speed="slow" className="bg-white border-y border-neutral-200 py-6 font-sans text-[12px] uppercase tracking-[0.5em] text-neutral-400" />
 
       {/* GALERIA DE PROJETOS */}
       <ProjectGallery />

@@ -4,6 +4,7 @@ import Marquee from "../Marquee";
 import ButtonWpp from "../shared/ButtonWpp";
 import TeachingMethods from "./TeachingMethods";
 import SocialProof from "./SocialProof";
+import Imagem from "next/image";
 
 export default function ProfessorTemplate({ data }: { data: Produto }) {
   const skills = ["Física & Matemática", "Preparação ENEM", "SimulAI Integration", "Mentoria Individual", "Didática Tech"];
@@ -46,11 +47,11 @@ export default function ProfessorTemplate({ data }: { data: Produto }) {
             <div className="absolute -inset-4 bg-emerald-500/10 rounded-full blur-3xl opacity-50"></div>
             <div className="relative aspect-4/5 bg-slate-100 rounded-3xl overflow-hidden border-8 border-white shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-700">
                <img 
-                 src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2" 
+                 src="/assets/professor/professora.jpeg" 
                  alt="Professor Alberto" 
                  className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000"
                />
-               <div className="absolute bottom-0 left-0 w-full p-8 bg-gradient-to-t from-emerald-900 to-transparent text-white">
+               <div className="absolute bottom-0 left-0 w-full p-8 bg-linear-to-t from-emerald-900 to-transparent text-white">
                   <p className="text-sm font-mono opacity-80 mb-1">Especialista em Exatas</p>
                   <h4 className="text-2xl font-black uppercase italic tracking-tighter">NotaOn Ecosystem</h4>
                </div>
@@ -59,13 +60,17 @@ export default function ProfessorTemplate({ data }: { data: Produto }) {
         </div>
       </header>
 
-      <Marquee items={skills} speed="normal" className="bg-slate-900 text-emerald-400 py-4 font-black text-[10px] uppercase tracking-[0.5em]" />
+      <Marquee items={skills} speed="normal" className="bg-slate-900 text-emerald-400 py-4 font-black text-[13px] uppercase tracking-[0.5em]" />
 
       {/* METODOLOGIA DE ENSINO */}
       <TeachingMethods />
 
       {/* PROVA SOCIAL / RESULTADOS */}
       <SocialProof />
+
+      <Imagem 
+        src="/assets/professor/motion.gif" alt="Metodologia de Ensino" width={1200} height={800} className="w-full h-auto rounded-3xl shadow-lg border border-slate-200 mt-16" 
+      />
 
       {/* FOOTER - Assinatura Educacional Tech */}
       <footer className="py-24 bg-white border-t border-slate-100">

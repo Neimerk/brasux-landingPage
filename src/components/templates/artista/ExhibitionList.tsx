@@ -7,21 +7,21 @@ export default function ExhibitionList() {
       title: "Caminhos do Jeca", 
       location: "Galeria CIC - Florianópolis", 
       type: "Solo Exhibition",
-      img: "https://images.unsplash.com/photo-1554188248-986adbb73be4" 
+      img: "/assets/artista/arte1.jpeg" 
     },
     { 
       year: "2025", 
       title: "Abstract Borders", 
       location: "MAC USP - São Paulo", 
       type: "Group Show",
-      img: "https://images.unsplash.com/photo-1492033204854-141b8ee48561" 
+      img: "/assets/artista/arte2.jpeg" 
     },
     { 
       year: "2024", 
       title: "Digital Soul", 
       location: "Louvre (Virtual Wing) - Paris", 
       type: "Collective",
-      img: "https://images.unsplash.com/photo-1561214115-f2f134cc4912" 
+      img: "/assets/artista/arte3.webp" 
     }
   ];
 

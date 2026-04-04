@@ -2,9 +2,12 @@
 
 export default function ProjectGallery() {
   const projects = [
-    { title: "Casa da Lagoa", img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c" },
-    { title: "Escritório Tech SC", img: "https://images.unsplash.com/photo-1497366216548-37526070297c" },
-    { title: "Loft Minimalista", img: "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e" }
+    { title: "Casa da Lagoa", img: "/assets/arquitetura/arquitetura-casa.jpg" },
+    { title: "Escritório Tech SC", img: "/assets/arquitetura/arquitetura-escritorio.jpeg" },
+    { title: "Loft Minimalista", img: "/assets/arquitetura/arquitetura-loft.jpeg" },
+    { title: "Residência Urbana", img: "/assets/arquitetura/arquitetura-residencial.jpeg" },
+    { title: "Consultoria de Design", img: "/assets/arquitetura/arquitetura-refinada.jpg" },
+    { title: "Projeto Comercial", img: "/assets/arquitetura/arquitetura-urbana.jpg" },
   ];
 
   return (

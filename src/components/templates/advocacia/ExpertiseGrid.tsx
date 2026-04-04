@@ -19,7 +19,7 @@ export default function ExpertiseGrid() {
             <div key={i} className="bg-white p-10 border-t-4 border-slate-900 shadow-sm hover:shadow-xl transition-all group flex flex-col">
               <div className="text-3xl mb-6">{e.icon}</div>
               <h4 className="text-xl font-bold text-slate-800 mb-4 font-serif leading-tight">{e.title}</h4>
-              <p className="text-slate-500 text-sm leading-relaxed mb-8 min-h-[80px] font-light">
+              <p className="text-slate-500 text-sm leading-relaxed mb-8 min-h-20 font-light">
                 {e.desc}
               </p>
               <div className="mt-auto">

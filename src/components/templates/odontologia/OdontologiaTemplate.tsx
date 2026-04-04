@@ -33,9 +33,9 @@ export default function OdontologiaTemplate({ data }: { data: Produto }) {
             />
           </div>
 
-          <div className="relative aspect-square bg-slate-100 rounded-[3rem] overflow-hidden shadow-2xl border-[12px] border-white group">
+          <div className="relative aspect-square bg-slate-100 rounded-[3rem] overflow-hidden shadow-2xl border-12 border-white group">
              <img 
-               src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95" 
+               src="/assets/odontologia/atendimento-odontologico.jpeg" 
                alt="Sorriso Perfeito" 
                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
              />
@@ -44,7 +44,7 @@ export default function OdontologiaTemplate({ data }: { data: Produto }) {
         <div className="absolute -top-20 -right-20 w-150 h-150 bg-emerald-50 rounded-full blur-3xl opacity-50 pointer-events-none"></div>
       </header>
 
-      <Marquee items={benefits} speed="normal" className="bg-emerald-600 text-white py-4 font-black uppercase italic text-xs tracking-widest shadow-lg" />
+      <Marquee items={benefits} speed="normal" className="bg-emerald-600 text-white py-4 font-black uppercase italic text-2Xl tracking-widest shadow-lg" />
 
       {/* GRADE DE TRATAMENTOS */}
       <TreatmentGrid />

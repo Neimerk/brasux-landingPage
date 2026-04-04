@@ -3,9 +3,75 @@
 import ButtonWpp from "../shared/ButtonWpp";
 
 const produtosExemplo = [
-  { id: 1, nome: "Produto Premium A", preco: "R$ 199,00", image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30" },
-  { id: 2, nome: "Combo Exclusive B", preco: "R$ 350,00", image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e" },
-  { id: 3, nome: "Acessório Tech C", preco: "R$ 89,00", image: "https://images.unsplash.com/photo-1491553895911-0055eca6402d" },
+  { id: 1, 
+    nome: "Camisa Technology", 
+    preco: "R$ 199,00", 
+    image: "/assets/ecommerce/camisas.webp" 
+  },
+  { id: 2, 
+    nome: "Bermuda Top", 
+    preco: "R$ 350,00", 
+    image: "/assets/ecommerce/bermuda.webp" 
+  },
+  { id: 3, 
+    nome: "calça Jeans", 
+    preco: "R$ 289,00", 
+    image: "/assets/ecommerce/calca.webp" 
+  },
+  { 
+    id: 4, 
+    nome: "Tênis Adidas Branco", 
+    preco: "R$ 499,00", 
+    image: "/assets/ecommerce/tenis1.avif" 
+  },
+  { 
+    id: 5, 
+    nome: "Tênis Sea Wave", 
+    preco: "R$ 399,00", 
+    image: "/assets/ecommerce/tenis2.webp" 
+  },
+  { 
+    id: 6, 
+    nome: "Tênis Ollie", 
+    preco: "Sob consulta", 
+    image: "/assets/ecommerce/tenis3.webp" 
+  },
+  { 
+    id: 7, 
+    nome: "Apple Watch SE 3 GPS", 
+    preco: "Sob consulta", 
+    image: "/assets/ecommerce/relogio.jpg" 
+  },
+  { 
+    id: 8, 
+    nome: "Relógio Victorinox Swiss Army", 
+    preco: "Sob consulta", 
+    image: "/assets/ecommerce/relogio2.webp" 
+  },
+  { 
+    id: 9, 
+    nome: "Pochete Crossbody", 
+    preco: "Sob consulta", 
+    image: "/assets/ecommerce/pochete.webp" 
+  },
+  { 
+    id: 10, 
+    nome: "Óculos de Sol Mormaii", 
+    preco: "Sob consulta", 
+    image: "/assets/ecommerce/oculos1.webp" 
+  },
+  { 
+    id: 11, 
+    nome: "Óculos de Sol Mandrake",
+    preco: "Sob consulta", 
+    image: "/assets/ecommerce/oculos2.avif" 
+  },
+  { 
+    id: 12, 
+    nome: "Óculos de Sol Oakley", 
+    preco: "Sob consulta", 
+    image: "/assets/ecommerce/oculos3.webp" 
+  },
 ];
 
 export default function ProductGrid() {
